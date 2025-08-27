@@ -160,11 +160,13 @@ i {
         -1px 1px 0 #000000,
         1px 1px 0 #000000;
 
-    
+
 }
+
 #contacto h2 {
     margin-bottom: 20px;
 }
+
 form {
     width: 60%;
     margin: auto;
@@ -172,21 +174,25 @@ form {
     flex-direction: column;
     gap: 1rem;
 }
+
 label {
     font-size: 1.4rem;
 }
 
 
-input, textarea {
+input,
+textarea {
     width: 100%;
     padding: 0.5rem;
     border: 1px solid var(--gris);
     border-radius: 4px;
 }
+
 textarea {
     height: 150px;
     resize: none;
 }
+
 fieldset {
     border: none;
     display: flex;
@@ -210,4 +216,66 @@ button:hover {
     outline: var(--colorPrincipal) 2px solid;
     color: var(--colorPrincipal);
     cursor: pointer;
+}
+
+
+
+
+@media (max-width: 1024px) {
+    html {
+        font-size: 32px;
+    }
+
+    header {
+        height: fit-content;
+    }
+
+    .containerHeader {
+        width: 90%;
+        margin: 90px auto 90px auto;
+        padding: 30px 0px;
+    }
+
+    .containerHabilidades {
+        width: 90%;
+        margin: 90px auto 90px auto;
+    }
+
+    .containerContacto {
+        width: 90%;
+        margin: 90px auto 90px auto;
+    }
+
+    form {
+        width: 90%;
+    }
+
+    input,
+    textarea {
+        font-size: 0.8rem;
+    }
+
+    button {
+        font-size: 0.8rem;
+    }
+}
+
+@media (max-width: 375px) {
+    html {
+        font-size: 16px;
+    }
+
+    nav>div {
+        gap: 30px;
+        flex-direction: column;
+    }
+
+    .containerHabilidades>div {
+        gap: 50px;
+    }
+
+    .containerHeader, .containerContacto {
+        width: 95%;
+    }
+
 }
